@@ -1,0 +1,25 @@
+{
+    "threats": [
+        {
+            "type": "Suspicious DNS",
+            "ip": "185.220.101.5",
+            "detail": "DNS malware-c2.com (3 раз)",
+            "risk_score": 3.8,
+            "risk_level": "Medium"
+        },
+        {
+            "type": "Vulnerability",
+            "ip": "N/A",
+            "detail": "CVE-2023-1234 (CVSS: 9.8)",
+            "risk_score": 4.9,
+            "risk_level": "Medium"
+        }
+    ],
+    "vulnerabilities": [
+        {
+            "cve_id": "CVE-2023-1234",
+            "cvss_score": 9.8,
+            "description": "Critical RCE"
+        }
+    ]
+}

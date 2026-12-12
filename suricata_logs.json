@@ -1,0 +1,8 @@
+[
+  {"timestamp": "2023-10-25T10:00:00", "src_ip": "185.220.101.5", "alert": "Suspicious DNS", "dns_query": "malware-c2.com"},
+  {"timestamp": "2023-10-25T10:01:00", "src_ip": "192.168.1.10", "alert": "Normal DNS", "dns_query": "google.com"},
+  {"timestamp": "2023-10-25T10:02:00", "src_ip": "185.220.101.5", "alert": "Suspicious DNS", "dns_query": "malware-c2.com"},
+  {"timestamp": "2023-10-25T10:03:00", "src_ip": "45.155.205.233", "alert": "SSH Scan", "dns_query": "none"},
+  {"timestamp": "2023-10-25T10:04:00", "src_ip": "185.220.101.5", "alert": "Suspicious DNS", "dns_query": "malware-c2.com"},
+  {"timestamp": "2023-10-25T10:05:00", "src_ip": "192.168.1.15", "alert": "Normal DNS", "dns_query": "yandex.ru"}
+]

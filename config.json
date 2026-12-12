@@ -1,0 +1,7 @@
+{
+  "log_file": "suricata_logs.json",
+  "cvss_threshold": 7.0,
+  "report_file": "report.json",
+  "chart_vuln": "vulnerability_chart.png",
+  "chart_risk": "risk_distribution_chart.png"
+}
